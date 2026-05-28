@@ -1,0 +1,2 @@
+# Corrugated-Telescopic-Boxes-for-Adjustable-Packaging-in-Southern-California
+Corrugated telescopic boxes in Southern California for adjustable, heavy duty, and industrial packaging applications. Extendable, sliding lid, and custom corrugated carton solutions designed for retail, manufacturing, healthcare, electronics, automotive, warehousing, and logistics industries with flexible sizing and strong protection.
